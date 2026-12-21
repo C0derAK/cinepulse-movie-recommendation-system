@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+db.sqlite3
+staticfiles/
+ml_artifacts/*.joblib
+ml_artifacts/*.pkl
+.DS_Store
